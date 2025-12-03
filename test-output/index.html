@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Automation" class="navigator-link">
+              <span class="suite-name border-failed">Automation</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Automation" class="navigator-link ">
+                    <span>C:\EclipseWorkspace\TestNGSalesforce\TestNG.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Automation" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Automation" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Automation" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Automation" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Automation" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Automation" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">23 methods, 1 failed,   22 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Automation" class="hide-methods failed suite-Automation"> (hide)</a> <!-- hide-methods failed suite-Automation -->
+                      <a href="#" panel-name="suite-Automation" class="show-methods failed suite-Automation"> (show)</a> <!-- show-methods failed suite-Automation -->
+                    </span>
+                    <div class="method-list-content failed suite-Automation">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.ContactNewTest" class="method navigator-link" hash-for-method="TC28_Mycontactsviewpage">TC28_Mycontactsviewpage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Automation -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Automation" class="hide-methods passed suite-Automation"> (hide)</a> <!-- hide-methods passed suite-Automation -->
+                      <a href="#" panel-name="suite-Automation" class="show-methods passed suite-Automation"> (show)</a> <!-- show-methods passed suite-Automation -->
+                    </span>
+                    <div class="method-list-content passed suite-Automation">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.OptyTest" class="method navigator-link" hash-for-method="TC15_Opportunitiestab">TC15_Opportunitiestab</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.OptyTest" class="method navigator-link" hash-for-method="TC16_newOpportunitiestab">TC16_newOpportunitiestab</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.OptyTest" class="method navigator-link" hash-for-method="TC17_Optypipelinereport">TC17_Optypipelinereport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.OptyTest" class="method navigator-link" hash-for-method="TC18_Optypipelinereport">TC18_Optypipelinereport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.OptyTest" class="method navigator-link" hash-for-method="TC19_Optyreport">TC19_Optyreport</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.LeadsTabTest" class="method navigator-link" hash-for-method="TC20_LeadsTab">TC20_LeadsTab</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.LeadsTabTest" class="method navigator-link" hash-for-method="TC21_Getleadsdrpdwnviewoptions">TC21_Getleadsdrpdwnviewoptions</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.LeadsTabTest" class="method navigator-link" hash-for-method="TC22_Todayslead">TC22_Todayslead</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.LeadsTabTest" class="method navigator-link" hash-for-method="TC23_TodaysLeadswork">TC23_TodaysLeadswork</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.LeadsTabTest" class="method navigator-link" hash-for-method="TC24_NewLeads">TC24_NewLeads</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.ContactNewTest" class="method navigator-link" hash-for-method="TC25_Createnewcontact">TC25_Createnewcontact</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.ContactNewTest" class="method navigator-link" hash-for-method="TC26_ContactNewView">TC26_ContactNewView</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.ContactNewTest" class="method navigator-link" hash-for-method="TC27_recentlycreatedcontact">TC27_recentlycreatedcontact</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.ContactNewTest" class="method navigator-link" hash-for-method="TC29_Viewcontact">TC29_Viewcontact</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.ContactNewTest" class="method navigator-link" hash-for-method="TC30_Contactnewviewerrormsg">TC30_Contactnewviewerrormsg</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.ContactNewTest" class="method navigator-link" hash-for-method="TC31_Contactnewviewcancelbtn">TC31_Contactnewviewcancelbtn</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.ContactNewTest" class="method navigator-link" hash-for-method="TC32_Createnewcontactsavendnewbtn">TC32_Createnewcontactsavendnewbtn</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.RandomScenarioAbouttabTest" class="method navigator-link" hash-for-method="TC33_Randomscenarioabouttab">TC33_Randomscenarioabouttab</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.RandomScenarioAbouttabTest" class="method navigator-link" hash-for-method="TC34_Randomscenarioeditlastname">TC34_Randomscenarioeditlastname</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.RandomScenarioAbouttabTest" class="method navigator-link" hash-for-method="TC35_Randomscenarioremovetab">TC35_Randomscenarioremovetab</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.RandomScenarioAbouttabTest" class="method navigator-link" hash-for-method="TC36_Randomscenarioblockcalenderevent">TC36_Randomscenarioblockcalenderevent</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation" title="com.training.tests.RandomScenarioAbouttabTest" class="method navigator-link" hash-for-method="TC37_Randomscenarioweeklyrecurrence">TC37_Randomscenarioweeklyrecurrence</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Automation -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Automation" class="panel Automation">
+          <div class="suite-Automation-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.training.tests.ContactNewTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC28_Mycontactsviewpage">
+                  </a> <!-- TC28_Mycontactsviewpage -->
+                  <span class="method-name">TC28_Mycontactsviewpage</span>
+                  <div class="stack-trace">java.lang.AssertionError: My Contacts  not selected. expected [true] but found [false]
+	at com.training.tests.ContactNewTest.TC28_Mycontactsviewpage(ContactNewTest.java:110)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation-class-failed -->
+          <div class="suite-Automation-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.training.tests.OptyTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC15_Opportunitiestab">
+                  </a> <!-- TC15_Opportunitiestab -->
+                  <span class="method-name">TC15_Opportunitiestab</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC16_newOpportunitiestab">
+                  </a> <!-- TC16_newOpportunitiestab -->
+                  <span class="method-name">TC16_newOpportunitiestab</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC17_Optypipelinereport">
+                  </a> <!-- TC17_Optypipelinereport -->
+                  <span class="method-name">TC17_Optypipelinereport</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC18_Optypipelinereport">
+                  </a> <!-- TC18_Optypipelinereport -->
+                  <span class="method-name">TC18_Optypipelinereport</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC19_Optyreport">
+                  </a> <!-- TC19_Optyreport -->
+                  <span class="method-name">TC19_Optyreport</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation-class-passed -->
+          <div class="suite-Automation-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.training.tests.RandomScenarioAbouttabTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC33_Randomscenarioabouttab">
+                  </a> <!-- TC33_Randomscenarioabouttab -->
+                  <span class="method-name">TC33_Randomscenarioabouttab</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC34_Randomscenarioeditlastname">
+                  </a> <!-- TC34_Randomscenarioeditlastname -->
+                  <span class="method-name">TC34_Randomscenarioeditlastname</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC35_Randomscenarioremovetab">
+                  </a> <!-- TC35_Randomscenarioremovetab -->
+                  <span class="method-name">TC35_Randomscenarioremovetab</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC36_Randomscenarioblockcalenderevent">
+                  </a> <!-- TC36_Randomscenarioblockcalenderevent -->
+                  <span class="method-name">TC36_Randomscenarioblockcalenderevent</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC37_Randomscenarioweeklyrecurrence">
+                  </a> <!-- TC37_Randomscenarioweeklyrecurrence -->
+                  <span class="method-name">TC37_Randomscenarioweeklyrecurrence</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation-class-passed -->
+          <div class="suite-Automation-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.training.tests.LeadsTabTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC20_LeadsTab">
+                  </a> <!-- TC20_LeadsTab -->
+                  <span class="method-name">TC20_LeadsTab</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC21_Getleadsdrpdwnviewoptions">
+                  </a> <!-- TC21_Getleadsdrpdwnviewoptions -->
+                  <span class="method-name">TC21_Getleadsdrpdwnviewoptions</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC22_Todayslead">
+                  </a> <!-- TC22_Todayslead -->
+                  <span class="method-name">TC22_Todayslead</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC23_TodaysLeadswork">
+                  </a> <!-- TC23_TodaysLeadswork -->
+                  <span class="method-name">TC23_TodaysLeadswork</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC24_NewLeads">
+                  </a> <!-- TC24_NewLeads -->
+                  <span class="method-name">TC24_NewLeads</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation-class-passed -->
+          <div class="suite-Automation-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.training.tests.ContactNewTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC25_Createnewcontact">
+                  </a> <!-- TC25_Createnewcontact -->
+                  <span class="method-name">TC25_Createnewcontact</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC26_ContactNewView">
+                  </a> <!-- TC26_ContactNewView -->
+                  <span class="method-name">TC26_ContactNewView</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC27_recentlycreatedcontact">
+                  </a> <!-- TC27_recentlycreatedcontact -->
+                  <span class="method-name">TC27_recentlycreatedcontact</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC29_Viewcontact">
+                  </a> <!-- TC29_Viewcontact -->
+                  <span class="method-name">TC29_Viewcontact</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC30_Contactnewviewerrormsg">
+                  </a> <!-- TC30_Contactnewviewerrormsg -->
+                  <span class="method-name">TC30_Contactnewviewerrormsg</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC31_Contactnewviewcancelbtn">
+                  </a> <!-- TC31_Contactnewviewcancelbtn -->
+                  <span class="method-name">TC31_Contactnewviewcancelbtn</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="TC32_Createnewcontactsavendnewbtn">
+                  </a> <!-- TC32_Createnewcontactsavendnewbtn -->
+                  <span class="method-name">TC32_Createnewcontactsavendnewbtn</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation-class-passed -->
+        </div> <!-- panel Automation -->
+        <div panel-name="test-xml-Automation" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\EclipseWorkspace\TestNGSalesforce\TestNG.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Automation&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.training.listeners.TestListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;login&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.training.tests.OptyTest&quot;/&gt;
+      &lt;class name=&quot;com.training.tests.LeadsTabTest&quot;/&gt;
+      &lt;class name=&quot;com.training.tests.ContactNewTest&quot;/&gt;
+      &lt;class name=&quot;com.training.tests.RandomScenarioAbouttabTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- login --&gt;
+&lt;/suite&gt; &lt;!-- Automation --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Automation" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Automation</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">login (4 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Automation" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Automation</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Automation" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Automation</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Automation');
+function tableData_Automation() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(23);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'TC25_Createnewcontact')
+data.setCell(0, 2, 'com.training.tests.ContactNewTest')
+data.setCell(0, 3, 15225);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'TC16_newOpportunitiestab')
+data.setCell(1, 2, 'com.training.tests.OptyTest')
+data.setCell(1, 3, 13788);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'TC35_Randomscenarioremovetab')
+data.setCell(2, 2, 'com.training.tests.RandomScenarioAbouttabTest')
+data.setCell(2, 3, 9795);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'TC22_Todayslead')
+data.setCell(3, 2, 'com.training.tests.LeadsTabTest')
+data.setCell(3, 3, 9759);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'TC37_Randomscenarioweeklyrecurrence')
+data.setCell(4, 2, 'com.training.tests.RandomScenarioAbouttabTest')
+data.setCell(4, 3, 9750);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'TC36_Randomscenarioblockcalenderevent')
+data.setCell(5, 2, 'com.training.tests.RandomScenarioAbouttabTest')
+data.setCell(5, 3, 7805);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'TC26_ContactNewView')
+data.setCell(6, 2, 'com.training.tests.ContactNewTest')
+data.setCell(6, 3, 7650);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'TC34_Randomscenarioeditlastname')
+data.setCell(7, 2, 'com.training.tests.RandomScenarioAbouttabTest')
+data.setCell(7, 3, 7303);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'TC32_Createnewcontactsavendnewbtn')
+data.setCell(8, 2, 'com.training.tests.ContactNewTest')
+data.setCell(8, 3, 7274);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'TC24_NewLeads')
+data.setCell(9, 2, 'com.training.tests.LeadsTabTest')
+data.setCell(9, 3, 6735);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'TC29_Viewcontact')
+data.setCell(10, 2, 'com.training.tests.ContactNewTest')
+data.setCell(10, 3, 5787);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'TC31_Contactnewviewcancelbtn')
+data.setCell(11, 2, 'com.training.tests.ContactNewTest')
+data.setCell(11, 3, 5298);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'TC15_Opportunitiestab')
+data.setCell(12, 2, 'com.training.tests.OptyTest')
+data.setCell(12, 3, 5109);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'TC33_Randomscenarioabouttab')
+data.setCell(13, 2, 'com.training.tests.RandomScenarioAbouttabTest')
+data.setCell(13, 3, 4953);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'TC17_Optypipelinereport')
+data.setCell(14, 2, 'com.training.tests.OptyTest')
+data.setCell(14, 3, 4712);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'TC30_Contactnewviewerrormsg')
+data.setCell(15, 2, 'com.training.tests.ContactNewTest')
+data.setCell(15, 3, 4346);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'TC23_TodaysLeadswork')
+data.setCell(16, 2, 'com.training.tests.LeadsTabTest')
+data.setCell(16, 3, 4121);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'TC19_Optyreport')
+data.setCell(17, 2, 'com.training.tests.OptyTest')
+data.setCell(17, 3, 3739);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'TC20_LeadsTab')
+data.setCell(18, 2, 'com.training.tests.LeadsTabTest')
+data.setCell(18, 3, 3650);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'TC18_Optypipelinereport')
+data.setCell(19, 2, 'com.training.tests.OptyTest')
+data.setCell(19, 3, 2935);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'TC27_recentlycreatedcontact')
+data.setCell(20, 2, 'com.training.tests.ContactNewTest')
+data.setCell(20, 3, 2151);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'TC28_Mycontactsviewpage')
+data.setCell(21, 2, 'com.training.tests.ContactNewTest')
+data.setCell(21, 3, 2044);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'TC21_Getleadsdrpdwnviewoptions')
+data.setCell(22, 2, 'com.training.tests.LeadsTabTest')
+data.setCell(22, 3, 2039);
+window.suiteTableData['Automation']= { tableData: data, tableDiv: 'times-div-Automation'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 2 minutes</span>
+              <div id="times-div-Automation">
+              </div> <!-- times-div-Automation -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Automation" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Automation</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Automation" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Automation" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.training.tests.OptyTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">launch</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">30670 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC15_Opportunitiestab</span>
+                <span class="method-start">37441 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">42585 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC16_newOpportunitiestab</span>
+                <span class="method-start">43905 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">57703 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC17_Optypipelinereport</span>
+                <span class="method-start">59203 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">63920 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC18_Optypipelinereport</span>
+                <span class="method-start">65306 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">68250 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC19_Optyreport</span>
+                <span class="method-start">70063 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">73808 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.training.tests.LeadsTabTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">launch</span>
+                <span class="method-start">74417 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">100795 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC20_LeadsTab</span>
+                <span class="method-start">105252 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">108909 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC21_Getleadsdrpdwnviewoptions</span>
+                <span class="method-start">110415 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">112459 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC22_Todayslead</span>
+                <span class="method-start">113879 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">123644 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC23_TodaysLeadswork</span>
+                <span class="method-start">125097 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">129224 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC24_NewLeads</span>
+                <span class="method-start">130879 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">137620 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.training.tests.ContactNewTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">launch</span>
+                <span class="method-start">138154 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">171250 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC25_Createnewcontact</span>
+                <span class="method-start">172703 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">187933 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC26_ContactNewView</span>
+                <span class="method-start">189454 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">197110 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC27_recentlycreatedcontact</span>
+                <span class="method-start">198599 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">200758 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">TC28_Mycontactsviewpage</span>
+                <span class="method-start">202195 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">204251 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC29_Viewcontact</span>
+                <span class="method-start">205702 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">211495 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC30_Contactnewviewerrormsg</span>
+                <span class="method-start">213131 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">217485 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC31_Contactnewviewcancelbtn</span>
+                <span class="method-start">218935 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">224240 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC32_Createnewcontactsavendnewbtn</span>
+                <span class="method-start">225806 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">233084 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.training.tests.RandomScenarioAbouttabTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">launch</span>
+                <span class="method-start">233631 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">261524 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC33_Randomscenarioabouttab</span>
+                <span class="method-start">264294 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">269255 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC34_Randomscenarioeditlastname</span>
+                <span class="method-start">270784 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">278093 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC35_Randomscenarioremovetab</span>
+                <span class="method-start">279585 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">289386 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC36_Randomscenarioblockcalenderevent</span>
+                <span class="method-start">290798 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method before">
+                <span class="method-name">everybeforetest</span>
+                <span class="method-start">298607 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">TC37_Randomscenarioweeklyrecurrence</span>
+                <span class="method-start">300140 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">309894 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

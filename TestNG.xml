@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name ="Automation">
+
+<listeners>
+<listener class-name="com.training.listeners.TestListener"></listener>
+
+</listeners>
+
+<test name ="login">
+<classes>
+<!--<class name="com.training.tests.LoginTest"/>
+<class name="com.training.tests.HomeTest"/>
+<class name="com.training.tests.CreateAccountTest"/>-->
+<class name="com.training.tests.OptyTest"/>
+<class name="com.training.tests.LeadsTabTest"/>
+<class name="com.training.tests.ContactNewTest"/>
+<class name="com.training.tests.RandomScenarioAbouttabTest"/>
+</classes>
+</test>
+
+</suite>

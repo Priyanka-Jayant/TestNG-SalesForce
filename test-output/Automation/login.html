@@ -1,0 +1,239 @@
+<html>
+<head>
+<title>TestNG:  login</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>login</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>22/1/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sun Nov 23 18:57:12 PST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>310 seconds (310483 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.training.tests.ContactNewTest.TC28_Mycontactsviewpage()'><b>TC28_Mycontactsviewpage</b><br>Test class: com.training.tests.ContactNewTest</td>
+<td><div><pre>java.lang.AssertionError: My Contacts  not selected. expected [true] but found [false]
+	at com.training.tests.ContactNewTest.TC28_Mycontactsviewpage(ContactNewTest.java:110)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace769526324", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace769526324'><pre>java.lang.AssertionError: My Contacts  not selected. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.training.tests.ContactNewTest.TC28_Mycontactsviewpage(ContactNewTest.java:110)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>2</td>
+<td>com.training.tests.ContactNewTest@4b2c5e02</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.training.tests.RandomScenarioAbouttabTest.TC35_Randomscenarioremovetab()'><b>TC35_Randomscenarioremovetab</b><br>Test class: com.training.tests.RandomScenarioAbouttabTest</td>
+<td></td>
+<td>9</td>
+<td>com.training.tests.RandomScenarioAbouttabTest@57a3e26a</td></tr>
+<tr>
+<td title='com.training.tests.RandomScenarioAbouttabTest.TC33_Randomscenarioabouttab()'><b>TC33_Randomscenarioabouttab</b><br>Test class: com.training.tests.RandomScenarioAbouttabTest</td>
+<td></td>
+<td>4</td>
+<td>com.training.tests.RandomScenarioAbouttabTest@57a3e26a</td></tr>
+<tr>
+<td title='com.training.tests.ContactNewTest.TC29_Viewcontact()'><b>TC29_Viewcontact</b><br>Test class: com.training.tests.ContactNewTest</td>
+<td></td>
+<td>5</td>
+<td>com.training.tests.ContactNewTest@4b2c5e02</td></tr>
+<tr>
+<td title='com.training.tests.OptyTest.TC19_Optyreport()'><b>TC19_Optyreport</b><br>Test class: com.training.tests.OptyTest</td>
+<td></td>
+<td>3</td>
+<td>com.training.tests.OptyTest@e25951c</td></tr>
+<tr>
+<td title='com.training.tests.ContactNewTest.TC26_ContactNewView()'><b>TC26_ContactNewView</b><br>Test class: com.training.tests.ContactNewTest</td>
+<td></td>
+<td>7</td>
+<td>com.training.tests.ContactNewTest@4b2c5e02</td></tr>
+<tr>
+<td title='com.training.tests.ContactNewTest.TC32_Createnewcontactsavendnewbtn()'><b>TC32_Createnewcontactsavendnewbtn</b><br>Test class: com.training.tests.ContactNewTest</td>
+<td></td>
+<td>7</td>
+<td>com.training.tests.ContactNewTest@4b2c5e02</td></tr>
+<tr>
+<td title='com.training.tests.RandomScenarioAbouttabTest.TC36_Randomscenarioblockcalenderevent()'><b>TC36_Randomscenarioblockcalenderevent</b><br>Test class: com.training.tests.RandomScenarioAbouttabTest</td>
+<td></td>
+<td>7</td>
+<td>com.training.tests.RandomScenarioAbouttabTest@57a3e26a</td></tr>
+<tr>
+<td title='com.training.tests.OptyTest.TC17_Optypipelinereport()'><b>TC17_Optypipelinereport</b><br>Test class: com.training.tests.OptyTest</td>
+<td></td>
+<td>4</td>
+<td>com.training.tests.OptyTest@e25951c</td></tr>
+<tr>
+<td title='com.training.tests.OptyTest.TC16_newOpportunitiestab()'><b>TC16_newOpportunitiestab</b><br>Test class: com.training.tests.OptyTest</td>
+<td></td>
+<td>13</td>
+<td>com.training.tests.OptyTest@e25951c</td></tr>
+<tr>
+<td title='com.training.tests.ContactNewTest.TC30_Contactnewviewerrormsg()'><b>TC30_Contactnewviewerrormsg</b><br>Test class: com.training.tests.ContactNewTest</td>
+<td></td>
+<td>4</td>
+<td>com.training.tests.ContactNewTest@4b2c5e02</td></tr>
+<tr>
+<td title='com.training.tests.LeadsTabTest.TC20_LeadsTab()'><b>TC20_LeadsTab</b><br>Test class: com.training.tests.LeadsTabTest</td>
+<td></td>
+<td>3</td>
+<td>com.training.tests.LeadsTabTest@a1f72f5</td></tr>
+<tr>
+<td title='com.training.tests.OptyTest.TC18_Optypipelinereport()'><b>TC18_Optypipelinereport</b><br>Test class: com.training.tests.OptyTest</td>
+<td></td>
+<td>2</td>
+<td>com.training.tests.OptyTest@e25951c</td></tr>
+<tr>
+<td title='com.training.tests.LeadsTabTest.TC24_NewLeads()'><b>TC24_NewLeads</b><br>Test class: com.training.tests.LeadsTabTest</td>
+<td></td>
+<td>6</td>
+<td>com.training.tests.LeadsTabTest@a1f72f5</td></tr>
+<tr>
+<td title='com.training.tests.LeadsTabTest.TC22_Todayslead()'><b>TC22_Todayslead</b><br>Test class: com.training.tests.LeadsTabTest</td>
+<td></td>
+<td>9</td>
+<td>com.training.tests.LeadsTabTest@a1f72f5</td></tr>
+<tr>
+<td title='com.training.tests.LeadsTabTest.TC23_TodaysLeadswork()'><b>TC23_TodaysLeadswork</b><br>Test class: com.training.tests.LeadsTabTest</td>
+<td></td>
+<td>4</td>
+<td>com.training.tests.LeadsTabTest@a1f72f5</td></tr>
+<tr>
+<td title='com.training.tests.RandomScenarioAbouttabTest.TC37_Randomscenarioweeklyrecurrence()'><b>TC37_Randomscenarioweeklyrecurrence</b><br>Test class: com.training.tests.RandomScenarioAbouttabTest</td>
+<td></td>
+<td>9</td>
+<td>com.training.tests.RandomScenarioAbouttabTest@57a3e26a</td></tr>
+<tr>
+<td title='com.training.tests.ContactNewTest.TC31_Contactnewviewcancelbtn()'><b>TC31_Contactnewviewcancelbtn</b><br>Test class: com.training.tests.ContactNewTest</td>
+<td></td>
+<td>5</td>
+<td>com.training.tests.ContactNewTest@4b2c5e02</td></tr>
+<tr>
+<td title='com.training.tests.LeadsTabTest.TC21_Getleadsdrpdwnviewoptions()'><b>TC21_Getleadsdrpdwnviewoptions</b><br>Test class: com.training.tests.LeadsTabTest</td>
+<td></td>
+<td>2</td>
+<td>com.training.tests.LeadsTabTest@a1f72f5</td></tr>
+<tr>
+<td title='com.training.tests.ContactNewTest.TC27_recentlycreatedcontact()'><b>TC27_recentlycreatedcontact</b><br>Test class: com.training.tests.ContactNewTest</td>
+<td></td>
+<td>2</td>
+<td>com.training.tests.ContactNewTest@4b2c5e02</td></tr>
+<tr>
+<td title='com.training.tests.RandomScenarioAbouttabTest.TC34_Randomscenarioeditlastname()'><b>TC34_Randomscenarioeditlastname</b><br>Test class: com.training.tests.RandomScenarioAbouttabTest</td>
+<td></td>
+<td>7</td>
+<td>com.training.tests.RandomScenarioAbouttabTest@57a3e26a</td></tr>
+<tr>
+<td title='com.training.tests.OptyTest.TC15_Opportunitiestab()'><b>TC15_Opportunitiestab</b><br>Test class: com.training.tests.OptyTest</td>
+<td></td>
+<td>5</td>
+<td>com.training.tests.OptyTest@e25951c</td></tr>
+<tr>
+<td title='com.training.tests.ContactNewTest.TC25_Createnewcontact()'><b>TC25_Createnewcontact</b><br>Test class: com.training.tests.ContactNewTest</td>
+<td></td>
+<td>15</td>
+<td>com.training.tests.ContactNewTest@4b2c5e02</td></tr>
+</table><p>
+</body>
+</html>
